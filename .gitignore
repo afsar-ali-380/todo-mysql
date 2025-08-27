@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# Sequelize specific (optional, if generated accidentally at root)
+config/config.json
+
+# Build / Coverage
+dist/
+build/
+coverage/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Misc
+*.pid
+*.seed

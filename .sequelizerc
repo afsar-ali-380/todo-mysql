@@ -1,0 +1,13 @@
+// .sequelizerc
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve('src/db/config/config.js'),
+  'models-path': path.resolve('src/db/models'),
+  'seeders-path': path.resolve('src/db/seeders'),
+  'migrations-path': path.resolve('src/db/migrations')
+};
+
+// Why? By default, the CLI writes to migrations/, models/, seeders/ in the root. We want them under src/db/….
+// Role: The CLI reads this file to know where to read/write configs, models, seeders, and migrations.
+// runtime app does not use .sequelizerc
